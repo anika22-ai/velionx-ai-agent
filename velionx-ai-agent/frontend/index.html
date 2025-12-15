@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Velionx AI Agent</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Velionx AI Career Agent</h1>
+      <p class="subtitle">AI-powered career readiness & job matching</p>
+
+      <div class="card">
+        <h2>Student Profile</h2>
+        <input id="name" placeholder="Name" />
+        <input id="skills" placeholder="Skills (comma separated)" />
+        <input id="role" placeholder="Target Role" />
+        <select id="communication">
+          <option value="low">Low Communication</option>
+          <option value="medium">Medium Communication</option>
+          <option value="high">High Communication</option>
+        </select>
+        <input
+          id="aptitude"
+          type="number"
+          placeholder="Aptitude Score (0-100)"
+        />
+      </div>
+
+      <div class="card">
+        <h2>Job Details</h2>
+        <input id="company" placeholder="Company Name" />
+        <input id="jobskills" placeholder="Required Skills (comma separated)" />
+      </div>
+
+      <button onclick="runAgent()">Analyze with AI</button>
+      <div id="loader" class="loader hidden"></div>
+
+      <div id="result" class="result"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
